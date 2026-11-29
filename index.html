@@ -68,7 +68,21 @@
   <div class="status" id="status">Tap “Find near me”, or type a city.</div>
   <div id="map"></div>
   <div class="grid" id="out"></div>
-  <div class="foot">Map data © OpenStreetMap contributors (ODbL). Nearby search via the free Overpass API. No account or API key required.</div>
+  <!-- content + city blocks mount points: js/content.js and js/blocks.js
+       do nothing without these two divs. Added 29 Nov 2026. -->
+  <div id="ncontent"></div>
+  <div id="nblocks"></div>
+
+    <nav class="nfoot" aria-label="More near-me sites">
+    <b>More near me:</b>
+    <a href="https://mapsnearme.pages.dev/">businesses</a> ·
+    <a href="https://atmsnearme.pages.dev/">ATMs</a> ·
+    <a href="https://petrolpumpsnearme.pages.dev/">petrol pumps</a> ·
+    <a href="https://hospitalsnearme-9cp.pages.dev/">hospitals</a> ·
+    <a href="https://examstatus.india-in.workers.dev/">exam results</a> ·
+    <a href="https://skmtools.pages.dev/">tools</a>
+  </nav>
+<div class="foot">Map data © OpenStreetMap contributors (ODbL). Nearby search via the free Overpass API. No account or API key required.</div>
 </div>
 <script>window.CAT={label:"Paint Shops Near Me",tags:[["shop", "paint"]]};</script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -78,7 +92,10 @@
   <!-- END owner-only analytics. Do not add anything below this line. -->
 
   <!-- PWA: shell cache only, /api/* never cached -->
-  <script src="/js/pwa.js"></script>
+    <!-- city blocks + thick content. Both are inert without #nblocks / #ncontent. -->
+  <script src="/js/blocks.js"></script>
+  <script src="/js/content.js"></script>
+<script src="/js/pwa.js"></script>
 <!-- ============================================================
      END OF PAGE — owner-only scripts above this comment.
      Do not append tracking, ads or third-party scripts without owner
