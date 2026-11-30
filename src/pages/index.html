@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ============================================================
+     DO-NOT-TOUCH REGISTER — read before editing (v1, 27 Nov 2026)
+     Site: paintshopnearme.pages.dev   ·   one repo = one site   ·   owner: SKM Studio Network
+     ------------------------------------------------------------
+     BEFORE ANY CHANGE, CHECK THE LOGS FIRST:
+       1. GSC clicks + impressions for the last 28 days
+       2. Beacon events for this host (owner-only collector)
+       3. The Notion decision log for this site
+     If clicks are already falling, do not change title, meta, canonical
+     or sitemap in the same pass — fix one thing and measure.
+     ------------------------------------------------------------
+     NEVER CHANGE WITHOUT EXPLICIT OWNER APPROVAL:
+       - <title>, meta description, <link rel="canonical">
+       - the google-site-verification tag
+       - sitemap.xml <loc> host, robots.txt Sitemap line
+       - the analytics beacon (owner-only, private — never make it public)
+       - these DOM ids/classes, every one is used by js/app.js:
+         #map #city #go #geo #radius #status #out .controls
+     ALLOWED FREELY: adding FAQ/copy blocks, new cards, internal links,
+     accessibility fixes, and any change that cannot reduce clicks.
+     Log every edit to Notion with date, what, why, and the before/after.
+     ------------------------------------------------------------
+     LINK RULE (27 Nov 2026): only link to hosts listed in owned-domains.json
+     in digipincode-india. hospitalsnearme.pages.dev is NOT ours - it is a
+     third-party hospital directory. Never link to it, never copy it into a
+     canonical, sitemap or robots file. .github/workflows/link-guard.yml fails
+     the build if any foreign host appears anywhere in this repo.
+     ============================================================ -->
+<title>Paint Shops Near Me — Find Nearby, Free Map</title>
+<meta name="description" content="paint stores. Find them near you on a free OpenStreetMap map with directions. No signup, no API key.">
+<link rel="canonical" href="https://paintshopnearme.pages.dev/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2563eb">
+<meta name="google-site-verification" content="GlkDu5ZL-CyyKjwPSj9d9X3Y2qsHUj_qAwRwxiLr7nI">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://paintshopnearme.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "Paintshop Near Me near me", "item": "https://paintshopnearme.pages.dev/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I find paintshop near me near me?", "acceptedAnswer": {"@type": "Answer", "text": "Open the live map on this page to see paintshop near me around you in India, with distance and directions. Free, no signup."}}, {"@type": "Question", "name": "Is this list free to use?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The map is free and needs no account. Data comes from OpenStreetMap, so always confirm live timings before travelling."}}, {"@type": "Question", "name": "Which cities are covered?", "acceptedAnswer": {"@type": "Answer", "text": "Major Indian cities and highway corridors are covered, and coverage grows every week as more places are verified."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Paintshop Near Me Near Me", "about": {"@type": "Thing", "name": "Paintshop Near Me"}, "inLanguage": "en-IN", "isAccessibleForFree": true}</script>
+<!-- PWA (owner-safe): shell cache only, /api/* is never cached -->
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head>
+<body>
+<header class="top"><a href="/">← SKM Near Me</a> <b>· Paint Shops Near Me</b></header>
+<div class="wrap">
+  <h1>Paint Shops Near Me</h1>
+<p class="answer-first" style="background:#fff7ed;color:#7c2d12;border-left:4px solid #ea580c;padding:.7rem .9rem;border-radius:8px;margin:1rem 0;font-size:1.02rem;font-weight:500"><b>Quick answer:</b> Use the live map below to find Paintshop Near Me near you — free OpenStreetMap, no signup, no API key. Tap “Find near me” or type any city.
+  <p class="sub">paint stores. Free map, no API key — data © OpenStreetMap contributors.</p>
+  <div class="controls">
+    <input id="city" type="search" placeholder="Type a city, e.g. Delhi" aria-label="City">
+    <button class="btn gh" id="go">Search city</button>
+    <button class="btn" id="geo">📍 Find near me</button>
+  </div>
+  <label class="meta">Radius
+    <select id="radius"><option value="2">2 km</option><option value="5" selected>5 km</option><option value="10">10 km</option><option value="25">25 km</option></select>
+  </label>
+  <div class="status" id="status">Tap “Find near me”, or type a city.</div>
+  <div id="map"></div>
+  <div class="grid" id="out"></div>
+  <!-- content + city blocks mount points: js/content.js and js/blocks.js
+       do nothing without these two divs. Added 29 Nov 2026. -->
+  <div id="ncontent"></div>
+  <div id="nblocks"></div>
+
+    <nav class="nfoot" aria-label="More near-me sites">
+    <b>More near me:</b>
+    <a href="https://mapsnearme.pages.dev/">businesses</a> ·
+    <a href="https://atmsnearme.pages.dev/">ATMs</a> ·
+    <a href="https://petrolpumpsnearme.pages.dev/">petrol pumps</a> ·
+    <a href="https://hospitalsnearme-9cp.pages.dev/">hospitals</a> ·
+    <a href="https://examstatus.india-in.workers.dev/">exam results</a> ·
+    <a href="https://skmtools.pages.dev/">tools</a>
+  </nav>
+<div class="foot">Map data © OpenStreetMap contributors (ODbL). Nearby search via the free Overpass API. No account or API key required.</div>
+</div>
+<script>window.CAT={label:"Paint Shops Near Me",tags:[["shop", "paint"]]};</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/js/app.js"></script>
+  <!-- OWNER-ONLY ANALYTICS — PRIVATE. Nothing public reads this. Do not edit. -->
+  <script src="/js/analytics.js"></script>
+  <!-- END owner-only analytics. Do not add anything below this line. -->
+
+  <!-- PWA: shell cache only, /api/* never cached -->
+    <!-- city blocks + thick content. Both are inert without #nblocks / #ncontent. -->
+  <script src="/js/blocks.js"></script>
+  <script src="/js/content.js"></script>
+<script src="/js/pwa.js"></script>
+<!-- ============================================================
+     END OF PAGE — owner-only scripts above this comment.
+     Do not append tracking, ads or third-party scripts without owner
+     approval; they are the fastest way to lose clicks and Core Web Vitals.
+     ============================================================ -->
+</body>
+</html>
