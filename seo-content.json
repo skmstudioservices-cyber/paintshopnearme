@@ -1,0 +1,69 @@
+{
+  "origin": "https://paintshopnearme.pages.dev",
+  "siteName": "Paint Shops Near Me",
+  "slug": "paint-shop-buying-guide",
+  "categoryLabel": "paint shop",
+  "kicker": "Paint selection and buying checklist",
+  "title": "How to Choose a Paint Shop and the Right Paint for Your Project in India",
+  "description": "A practical guide to comparing nearby paint shops, choosing interior and exterior paint, estimating quantity and checking product details before buying.",
+  "intro": "Finding a nearby paint shop is only the first step. The useful decision is matching the paint system, surface condition, finish, quantity and application method to the room or structure. Use this guide to prepare questions before visiting a store.",
+  "guideCardTitle": "Paint shop buying guide: finishes, quantities and checks",
+  "guideCardDescription": "Compare paint types, estimate what you need and prepare a store checklist before purchasing.",
+  "sections": [
+    {
+      "heading": "Start with the surface, not the colour",
+      "body": "Identify whether the surface is an interior wall, exterior wall, metal, wood, ceiling or a previously painted surface. Each needs a compatible primer and coating. Damp patches, flaking paint, chalking and cracks should be addressed before a new coat; covering a moisture problem usually causes the finish to fail again.",
+      "points": [
+        "Ask the store to confirm that primer and topcoat are compatible with the surface.",
+        "For exterior walls, compare weather resistance, not just the shade.",
+        "For metal, ask about rust treatment and a suitable metal primer.",
+        "For wood, confirm whether the system is paint, stain, polish or clear coat."
+      ]
+    },
+    {
+      "heading": "Compare finish, coverage and total cost",
+      "body": "A low price per litre does not always mean a lower project cost. Compare the product's stated coverage, recommended number of coats, dilution instructions, drying time and washability. Coverage changes with porosity, preparation, application tool and colour change, so treat pack estimates as planning figures rather than guarantees.",
+      "points": [
+        "Choose matte, satin or sheen based on cleaning needs and appearance.",
+        "Check the label for coverage per coat and recommended coat count.",
+        "Ask whether tinting is included and whether the shade can be reproduced later.",
+        "Keep the product name, shade code, batch number and invoice."
+      ]
+    },
+    {
+      "heading": "Estimate quantity before you travel",
+      "body": "Measure the length and height of each wall, subtract large doors and windows, then add the ceiling separately if it will be painted. Multiply the paintable area by the number of coats and divide by the manufacturer's coverage figure. Add an allowance for rough or absorbent surfaces, then ask the retailer to confirm the estimate against the product label.",
+      "points": [
+        "Do not use one coverage figure for every brand or surface.",
+        "Buy enough of the same shade and batch for one continuous wall where possible.",
+        "Keep leftover paint sealed and labelled for touch-ups.",
+        "Use the manufacturer's technical data sheet for preparation and drying instructions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I choose between interior and exterior paint?",
+      "a": "Match the coating to the surface and exposure. Exterior systems are designed for outdoor weather conditions; an interior wall product should not be assumed suitable outdoors. Ask for the product data sheet and compatible primer."
+    },
+    {
+      "q": "How much paint is needed for one room?",
+      "a": "Measure wall and ceiling areas, calculate the number of coats and divide by the coverage printed for the exact product. Surface porosity and colour change affect real use, so confirm the estimate with the shop."
+    },
+    {
+      "q": "Is washable paint always better?",
+      "a": "Washability can help in kitchens, hallways and high-contact rooms, but the correct finish depends on wall condition, light reflection and cleaning needs. Compare technical specifications rather than relying only on a product label."
+    },
+    {
+      "q": "What should I take to a paint shop?",
+      "a": "Bring measurements, a photo of the surface, the existing shade or shade code, details of damp or peeling areas, and your preferred finish. This makes the recommendation and quantity estimate more accurate."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bureau of Indian Standards",
+      "url": "https://www.bis.gov.in/",
+      "note": "Product standards and certification information where applicable."
+    }
+  ]
+}

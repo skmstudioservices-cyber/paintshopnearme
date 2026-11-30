@@ -8,12 +8,13 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/postbuild.mjs",
+    "build": "astro build && node scripts/postbuild.mjs && node scripts/seo-postbuild.mjs && tailwindcss -i src/styles/tailwind.css -o dist/assets/tailwind.css --minify",
     "preview": "astro preview"
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.4.13",
-    "tailwindcss": "4.3.5"
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/cli": "4.3.5"
   }
 }
