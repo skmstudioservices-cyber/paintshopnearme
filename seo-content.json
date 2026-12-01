@@ -65,5 +65,66 @@
       "url": "https://www.bis.gov.in/",
       "note": "Product standards and certification information where applicable."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "paint-selection-surface-preparation-and-quantity-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "paint shop",
+      "title": "Choosing Paint and Supplies: Surface Preparation, Finish and Quantity",
+      "description": "Plan a paint purchase with checks for surface type, preparation, finish, coverage, colour matching, ventilation and safe storage.",
+      "intro": "A paint-shop listing helps you find a supplier, but it does not confirm that a product suits your surface or project. Identify the material and condition, ask for the product data sheet and calculate the required quantity using the manufacturer's coverage guidance.",
+      "sections": [
+        {
+          "heading": "Identify the surface and prepare it correctly",
+          "body": "Interior walls, exterior masonry, metal and wood need different preparation and compatible coatings. Check whether the surface is damp, chalky, rusty or previously painted, and ask the supplier which primer or preparation steps are required. Do not apply a product outside its stated use.",
+          "points": [
+            "Identify the surface material and current condition.",
+            "Ask whether cleaning, sanding, repair or primer is needed.",
+            "Use the manufacturer's instructions for compatible coatings."
+          ]
+        },
+        {
+          "heading": "Compare finish, coverage and colour",
+          "body": "Finish, sheen, coverage and drying time vary by product and application method. Ask for the technical data sheet and test a small sample where colour matching is important. Coverage depends on surface texture, porosity and number of coats, so calculate quantity using the product's stated guidance rather than a fixed estimate.",
+          "points": [
+            "Compare finish, coverage and drying time on the product data sheet.",
+            "Test a sample in the actual lighting where practical.",
+            "Calculate quantity using surface area and manufacturer guidance."
+          ]
+        },
+        {
+          "heading": "Use and store paint safely",
+          "body": "Follow the label for ventilation, protective equipment, mixing and drying. Keep products away from children, heat and ignition sources, and store or dispose of leftovers according to local requirements. For large or specialist coatings, use a qualified applicator and follow the product safety information.",
+          "points": [
+            "Follow label and safety-data instructions for ventilation and protection.",
+            "Keep containers sealed and stored as directed.",
+            "Dispose of leftover paint and containers responsibly."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can one paint type be used on every surface?",
+          "a": "No. Products are formulated for different materials and conditions. Match the coating and primer to the surface and manufacturer's instructions."
+        },
+        {
+          "q": "How much paint should I buy?",
+          "a": "Measure the surface area and use the manufacturer's coverage figures, allowing for surface condition and the number of coats."
+        },
+        {
+          "q": "Should I mix different paint products to match a colour?",
+          "a": "Do not mix products unless the manufacturer confirms compatibility. Use a colour-matching service or test sample instead."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bureau of Indian Standards",
+          "url": "https://www.bis.gov.in/",
+          "note": "Product standards and certification information where applicable."
+        }
+      ]
+    }
   ]
 }
