@@ -38,7 +38,7 @@ function renderGuide(guide, allGuides) {
   });
   const toc = sections.length ? '<nav class="mt-7 rounded-2xl border border-slate-200 bg-white p-5 md:p-6" aria-label="Table of contents"><details open><summary class="cursor-pointer font-semibold text-slate-900">On this page</summary><ol class="mt-3 grid gap-2 sm:grid-cols-2">' + sections.map((s,i) => '<li><a class="text-sm font-medium text-blue-700 underline decoration-blue-200 underline-offset-4 hover:text-blue-900" href="#' + esc(s.id) + '">' + esc(s.heading) + '</a></li>').join('') + '</ol></details></nav>' : '';
   const faqs = (guide.faqs || []).map((faq) => '<details class="rounded-xl border border-slate-200 bg-white p-4"><summary class="cursor-pointer font-semibold text-slate-900">' + esc(faq.q) + '</summary><p class="mt-3 leading-7 text-slate-700">' + esc(faq.a) + '</p></details>').join('');
-  const sources = (guide.sources || data.sources || []).map((s) => '<li><a class="underline decoration-slate-400 underline-offset-4" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a>' + (s.note ? ' — ' + esc(s.note) : '') + '</li>').join('');
+  const sources = (guide.sources || data.sources || []).map((s) => '<li><strong>' + esc(s.label) + '</strong>' + (s.note ? ' — ' + esc(s.note) : '') + '</li>').join('');
   const org = {'@type':'Organization',name:'SKM Studio Network',url:origin + '/'};
   const articleSchema = {'@context':'https://schema.org','@type':'Article',headline:guide.title,description:guide.description,datePublished:guide.datePublished || published,dateModified:guide.dateModified || published,inLanguage:'en-IN',mainEntityOfPage:articleUrl,author:org,publisher:org,isAccessibleForFree:true};
   const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:(guide.faqs || []).map((f)=>({'@type':'Question',name:f.q,acceptedAnswer:{'@type':'Answer',text:f.a}}))};
@@ -64,7 +64,7 @@ function renderGuide(guide, allGuides) {
     relatedHtml +
     (faqs ? '<section class="mt-10"><h2 class="mb-4 text-2xl font-semibold text-slate-900">Common questions</h2><div class="space-y-3">' + faqs + '</div></section>' : '') +
     '<section class="mt-10"><h2 class="mb-3 text-xl font-semibold text-slate-900">Sources and further checks</h2><ul class="list-disc space-y-2 pl-6 text-sm leading-6 text-slate-700">' +
-    '<li><a class="underline" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap attribution and data licence</a> — map data can be incomplete or out of date.</li>' + sources + '</ul>' +
+    '<li>OpenStreetMap contributors — attribution; map data can be incomplete or out of date.</li>' + sources + '</ul>' +
     '<p class="mt-5 text-sm leading-6 text-slate-600">This guide is general information, not a substitute for confirmation from the relevant business, public authority or qualified professional. We do not invent ratings, opening hours, prices, availability or official affiliations. Where a detail is not shown, contact the provider or check its official channel.</p></section>' +
     '</article></main><footer class="mt-12 border-t border-slate-200 bg-white"><div class="mx-auto max-w-4xl px-4 py-6 text-sm text-slate-500">© ' + esc(data.siteName) + ' · Map data attribution: OpenStreetMap contributors</div></footer><script src="/js/pwa-register.js" defer></script></body></html>';
 }
